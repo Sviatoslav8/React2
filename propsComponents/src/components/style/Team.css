@@ -1,0 +1,23 @@
+.team-container{
+    width: 500px;
+    border-radius: 10px;
+    height: 200px;
+    margin-bottom: 20px;
+}
+
+.title-team{
+    color: aliceblue;
+    text-align: center;
+}
+
+.description-team{
+    color: aliceblue;
+    text-align: center;
+}
+
+.container-member{
+    color: aliceblue;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+}

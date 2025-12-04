@@ -1,0 +1,16 @@
+.container-feature{
+    width: 390px;
+    height: auto;
+    background-color: rgb(87, 228, 111);
+    margin-bottom: 10px;
+    border-radius: 10px 0 10px 0;
+    padding: 5px;
+}
+
+.title-feature{
+    color: #22660d;
+}
+
+.description-feature{
+    color: #e2fad9;
+}
